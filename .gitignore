@@ -1,0 +1,17 @@
+# Arquivos e pastas de sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários do editor
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Pastas de dependências (caso use futuramente)
+node_modules/
+dist/
+build/
+
+# Cache do navegador/servidor local
+.cache/

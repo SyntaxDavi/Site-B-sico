@@ -1,0 +1,58 @@
+/* theme.css */
+
+body.tema-escuro .calculadora #display {
+  color: white !important;
+  background-color: #333;
+}
+
+body.tema-escuro {
+    background-color: #121212;
+    color: #e0e0e0;
+  }
+  
+  body.tema-escuro header {
+    background-color: #2c2c2c;
+  }
+  
+  body.tema-escuro nav a {
+    color: #bb86fc;
+  }
+  
+  body.tema-escuro main section {
+    background-color: #1e1e1e;
+    box-shadow: 0 2px 5px rgba(255,255,255,0.1);
+  }
+  
+  body.tema-escuro .calculadora {
+    background-color: #2a2a2a;
+    color: #e0e0e0;
+  }
+  
+  body.tema-escuro .tecla {
+    background-color: #3a3a3a;
+  }
+  
+  body.tema-escuro .tecla:hover {
+    background-color: #4a4a4a;
+  }
+  
+  body.tema-escuro #limpar {
+    background-color: #5a2e8a;
+  }
+  
+  body.tema-escuro #limpar:hover {
+    background-color: #7039a6;
+  }
+  
+  body.tema-escuro button {
+    background-color: #5a2e8a;
+  }
+  
+  body.tema-escuro button:hover {
+    background-color: #7039a6;
+  }
+  
+  body.tema-escuro #toggle-tema {
+    color: #bb86fc;
+  }
+  

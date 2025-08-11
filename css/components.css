@@ -1,0 +1,92 @@
+/* components.css */
+
+.botoes-contador {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 200px;
+  margin-top: 10px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.botoes-contador button {
+  width: 100%;
+}
+
+/* Botão padrão */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: #8c53ce;
+  color: white;
+  font-size: 1rem;
+}
+
+button:hover {
+  background-color: #c44ac9;
+}
+
+.calculadora {
+  max-width: 320px;
+  margin: 0 auto;
+  background-color: #7e3da1;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  color: white;
+}
+
+.calculadora h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.display {
+  width: 100%;
+  height: 40px;
+  font-size: 1.2rem;
+  text-align: right;
+  padding: 5px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 4px;
+}
+
+.teclado {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.tecla {
+  padding: 15px 0;
+  font-size: 1.1rem;
+  background-color: #9b4fc5;
+  border: none;
+  border-radius: 6px;
+}
+
+.tecla:hover {
+  background-color: #b05ccf;
+}
+
+#limpar {
+  grid-column: span 4;
+  background-color: #d14fc5;
+}
+
+#limpar:hover {
+  background-color: #e57ad9;
+}
+
+#toggle-tema {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: white;
+  margin-top: 5px;
+}
